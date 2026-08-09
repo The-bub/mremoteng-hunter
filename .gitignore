@@ -1,0 +1,16 @@
+# loot / harvested data — never commit real engagement data
+loot/
+*.confCons.xml
+*.backup
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/

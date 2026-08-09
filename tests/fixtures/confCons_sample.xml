@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mrng:Connections xmlns:mrng="http://mremoteng.org" Name="Connections" EncryptionEngine="AES" BlockCipherMode="GCM" KdfIterations="1000" FullFileEncryption="false" ConfVersion="2.6">
+  <Node Name="DC01" Type="Connection" Descr="" Hostname="10.10.5.10" Protocol="RDP" Port="3389" Domain="CORP" Username="administrator" Password="QDtmKQ0hx588Z6fz1o081v/psOfVTQVJjWx+75RqwC/vjhkvBmMVZUsmZshVI0ipR6r2DcZRSszJsuU=" />
+  <Node Name="Linux" Type="Container">
+    <Node Name="web01" Type="Connection" Descr="" Hostname="10.10.5.20" Protocol="SSH2" Port="22" Domain="" Username="root" Password="6ePqsl2b7SUUVd8mlruZjRJM0X/mUNQpo8ij4yaISiyww0pDUQ41oVHFYKp8TgZsmiv9+wGcerkSiQVe" />
+  </Node>
+</mrng:Connections>

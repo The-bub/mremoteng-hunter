@@ -1,0 +1,4 @@
+pycryptodome>=3.19
+lxml>=5.0
+click>=8.1
+rich>=13.0
